@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danilo Azevedo - Portfólio Profissional</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
+        }
+
+        .section-separator {
+            width: 100%;
+            height: 10px;
+            background-color: #e5e7eb;
+            margin: 4rem 0;
+        }
+
+        .scroll-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #10b981;
+            color: white;
+            padding: 12px;
+            border-radius: 50%;
+            display: none;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: opacity 0.3s;
+            z-index: 100;
+        }
+
+        .scroll-to-top.show {
+            display: block;
+        }
+
+        .whatsapp-button {
+            background-color: #25d366;
+            color: white;
+            padding: 1rem 2rem;
+            border-radius: 9999px;
+            font-weight: 700;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.2s, background-color 0.2s;
+        }
+
+        .whatsapp-button:hover {
+            background-color: #128c7e;
+            transform: scale(1.05);
+        }
+
+        .card {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.2), 0 10px 10px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        .mobile-menu-btn {
+            display: block;
+        }
+
+        @media (min-width: 768px) {
+            .mobile-menu-btn {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#hero" class="text-2xl font-bold text-gray-900">Danilo Azevedo</a>
+            
+            <!-- Desktop Menu -->
+            <div class="space-x-4 hidden md:block">
+                <a href="#about" class="text-gray-600 hover:text-gray-900 transition-colors">Sobre Mim</a>
+                <a href="#experience" class="text-gray-600 hover:text-gray-900 transition-colors">Experiência</a>
+                <a href="#skills" class="text-gray-600 hover:text-gray-900 transition-colors">Habilidades</a>
+                <a href="#contact" class="text-gray-600 hover:text-gray-900 transition-colors">Contato</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" class="mobile-menu-btn focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-900" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg py-4">
+            <a href="#about" class="block px-4 py-2 text-gray-600 hover:text-gray-900 transition-colors">Sobre Mim</a>
+            <a href="#experience" class="block px-4 py-2 text-gray-600 hover:text-gray-900 transition-colors">Experiência</a>
+            <a href="#skills" class="block px-4 py-2 text-gray-600 hover:text-gray-900 transition-colors">Habilidades</a>
+            <a href="#contact" class="block px-4 py-2 text-gray-600 hover:text-gray-900 transition-colors">Contato</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4">
+
+        <!-- Hero Section -->
+        <section id="hero" class="py-20 text-center">
+            <div class="relative w-full max-w-4xl mx-auto h-96 rounded-2xl overflow-hidden shadow-xl bg-teal-800 flex flex-col items-center justify-center">
+                <h1 class="text-4xl sm:text-5xl font-extrabold text-white leading-tight">Danilo Azevedo Silva</h1>
+                <a href="https://api.whatsapp.com/send/?phone=5575991604577&text&type=phone_number&app_absent=0" target="_blank" class="mt-8 whatsapp-button">
+                    Fale Comigo no WhatsApp
+                </a>
+            </div>
+        </section>
+
+        <!-- Personal Data Section -->
+        <section id="personal-data" class="py-12">
+            <div class="card p-8">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Dados Pessoais</h2>
+                <div class="grid md:grid-cols-2 gap-4">
+                    <p class="text-gray-700"><span class="font-semibold">Nome:</span> Danilo Azevedo Silva</p>
+                    <p class="text-gray-700"><span class="font-semibold">Telefone:</span> 75 9 9160-4577</p>
+                    <p class="text-gray-700 md:col-span-2"><span class="font-semibold">E-mail:</span> daniloazevedo1357@gmail.com</p>
+                    <p class="text-gray-700 md:col-span-2"><span class="font-semibold">Endereço:</span> Bairro Sim, Feira de Santana Ba.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-12">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div class="card p-8">
+                    <h2 class="text-3xl font-bold text-gray-900 mb-4">Sobre Mim</h2>
+                    <p class="text-gray-700 leading-relaxed">
+                        Profissional com experiência em áreas de gestão, análise de dados e marketing. Possuo habilidades em análise de dados e otimização de processos, com experiência em vendas online, principalmente e-commerce e publicidade online.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed mt-4">
+                        Minha visão empreendedora e experiência podem contribuir significativamente para o crescimento e sucesso das operações de uma empresa. Sou proativo na identificação e implementação de melhorias, garantindo a precisão e a confiabilidade das informações.
+                    </p>
+                </div>
+                <!-- Removemos a imagem para simplificar a seção -->
+                <div class="hidden md:block"></div>
+            </div>
+        </section>
+
+        <div class="section-separator"></div>
+        <div class="text-center my-8">
+            <a href="https://api.whatsapp.com/send/?phone=5575991604577&text&type=phone_number&app_absent=0" target="_blank" class="whatsapp-button">
+                        Entre em Contato Agora!
+                    </a>
+        </div>
+        <div class="section-separator"></div>
+
+        <!-- Experience Section -->
+        <section id="experience" class="py-12">
+            <h2 class="text-3xl font-bold text-center text-gray-900 mb-8">Experiência Profissional</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Bela Modas -->
+                <div class="card p-6">
+                    <h3 class="text-2xl font-semibold text-gray-900">Analista de E-commerce</h3>
+                    <p class="text-gray-600 mt-1">Bela Modas | Desde Julho/2022</p>
+                    <ul class="list-disc list-inside mt-4 text-gray-700 space-y-2">
+                        <li>Elaboração de relatórios financeiros e de desempenho para a gestão, com foco no manuseio de dados numéricos.</li>
+                        <li>Otimização de processos, incluindo logística de troca e devolução.</li>
+                        <li>Gestão e organização de alto volume de informações e dados, garantindo precisão e confiabilidade.</li>
+                        <li>Resolução de instabilidades e mau funcionamento do e-commerce.</li>
+                    </ul>
+                </div>
+                <!-- Freelancer -->
+                <div class="card p-6">
+                    <h3 class="text-2xl font-semibold text-gray-900">Gestor de Tráfego Pago</h3>
+                    <p class="text-gray-600 mt-1">Trabalho como Freelancer | 2021-2022</p>
+                    <ul class="list-disc list-inside mt-4 text-gray-700 space-y-2">
+                        <li>Planejamento e execução de campanhas de publicidade online.</li>
+                        <li>Análise de desempenho e foco no retorno sobre o investimento (ROI).</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <div class="section-separator"></div>
+
+        <!-- Skills & Education Section -->
+        <section id="skills" class="py-12">
+            <h2 class="text-3xl font-bold text-center text-gray-900 mb-8">Habilidades & Formação</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Data Analysis -->
+                <div class="card p-6 text-center">
+                    <div class="text-4xl text-teal-600 mb-4">📊</div>
+                    <h3 class="text-2xl font-semibold text-gray-900">Análise de Dados</h3>
+                    <p class="text-gray-600 mt-2">Habilidade comprovada na elaboração de relatórios e análise de performance.</p>
+                </div>
+                <!-- Process Optimization -->
+                <div class="card p-6 text-center">
+                    <div class="text-4xl text-teal-600 mb-4">⚙️</div>
+                    <h3 class="text-2xl font-semibold text-gray-900">Otimização de Processos</h3>
+                    <p class="text-gray-600 mt-2">Experiência na melhoria de fluxos de trabalho para maior eficiência.</p>
+                </div>
+                <!-- Marketing -->
+                <div class="card p-6 text-center">
+                    <div class="text-4xl text-teal-600 mb-4">📈</div>
+                    <h3 class="text-2xl font-semibold text-gray-900">Marketing Digital</h3>
+                    <p class="text-gray-600 mt-2">Conhecimento em gestão de tráfego pago e publicidade online.</p>
+                </div>
+                <!-- E-commerce -->
+                <div class="card p-6 text-center">
+                    <div class="text-4xl text-teal-600 mb-4">🛒</div>
+                    <h3 class="text-2xl font-semibold text-gray-900">E-commerce</h3>
+                    <p class="text-gray-600 mt-2">Experiência completa em gestão de loja online e suas instabilidades.</p>
+                </div>
+                <!-- Accounting -->
+                <div class="card p-6 text-center">
+                    <div class="text-4xl text-teal-600 mb-4">💰</div>
+                    <h3 class="text-2xl font-semibold text-gray-900">Assistente de Contabilidade</h3>
+                    <p class="text-gray-600 mt-2">Formação em Assistente de Contabilidade pelo IFRS, com conclusão em Julho/2025.</p>
+                </div>
+                <!-- Google Ads -->
+                <div class="card p-6 text-center">
+                    <div class="text-4xl text-teal-600 mb-4">🔍</div>
+                    <h3 class="text-2xl font-semibold text-gray-900">Google Ads</h3>
+                    <p class="text-gray-600 mt-2">Formação em Google Ads: Para Negócios Locais, com conhecimento vitalício.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-12">
+            <div class="text-center">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">Vamos Conectar?</h2>
+                <p class="text-gray-700 max-w-2xl mx-auto">
+                    Estou sempre em busca de novos desafios e oportunidades. Sinta-se à vontade para entrar em contato para discutir como minhas habilidades podem agregar valor à sua equipe.
+                </p>
+                <div class="mt-8 flex justify-center space-x-4">
+                    <a href="https://api.whatsapp.com/send/?phone=5575991604577&text&type=phone_number&app_absent=0" target="_blank" class="whatsapp-button">
+                        WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 text-gray-400 text-center py-6 mt-12">
+        <p>&copy; 2025 Danilo Azevedo Silva. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <div id="scrollToTop" class="scroll-to-top">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+        </svg>
+    </div>
+
+    <script>
+        // JavaScript for scroll-to-top button functionality
+        const scrollToTopBtn = document.getElementById('scrollToTop');
+        
+        window.onscroll = function() {
+            if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+                scrollToTopBtn.classList.add('show');
+            } else {
+                scrollToTopBtn.classList.remove('show');
+            }
+        };
+
+        scrollToTopBtn.addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // JavaScript for mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
